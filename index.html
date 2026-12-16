@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcos Gabriel Pires (@shoowt) — Portfólio</title>
+  <meta
+    name="description"
+    content="Portfólio de Marcos Gabriel Pires (@shoowt) — Desenvolvedor Full-Stack, Back-End e entusiasta de Segurança Cibernética. Projetos em TypeScript, Next.js, Python, Node.js, Kotlin e Redes."
+  />
+  <meta property="og:title" content="Marcos Gabriel Pires — Portfólio" />
+  <meta
+    property="og:description"
+    content="Desenvolvedor Full-Stack, Back-End & Segurança Cibernética. Conheça meus projetos públicos, stack técnica e formas de contato."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shoowt.github.io/" />
+  <meta name="theme-color" content="#080a0f" />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="bg-backdrop" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Início — Marcos Gabriel Pires">
+        <span class="brand-badge">MG</span>
+        <span>Marcos Pires</span>
+        <span class="brand-handle">@shoowt</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link" href="#projetos">Projetos</a>
+        <a class="nav-link" href="#sobre">Sobre &amp; Stack</a>
+        <a class="nav-link" href="#formacao">Formação</a>
+        <a class="nav-link" href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-secondary btn-sm header-cta" href="https://github.com/shoowt" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.55 2.55 0 0 0 3.49 1 2.56 2.56 0 0 1 .76-1.6c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 0 1 1.24-3.22 4.3 4.3 0 0 1 .12-3.18s1.01-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23a4.3 4.3 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.8 5.62-5.48 5.92a2.86 2.86 0 0 1 .82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <a class="btn btn-primary btn-sm header-cta" href="#contato">Falar comigo</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile">
+    <a class="nav-link" href="#projetos">Projetos</a>
+    <a class="nav-link" href="#sobre">Sobre &amp; Stack</a>
+    <a class="nav-link" href="#formacao">Formação</a>
+    <a class="nav-link" href="#contato">Contato</a>
+    <a class="nav-link" href="https://github.com/shoowt" target="_blank" rel="noopener noreferrer">GitHub (@shoowt) ↗</a>
+  </nav>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="heroAvailability">Disponível para projetos e oportunidades</span>
+          </div>
+
+          <h1 class="hero-title">
+            Olá, eu sou <br />
+            <span class="accent-text" id="heroName">Marcos Gabriel Pires</span>
+          </h1>
+
+          <p class="hero-subtitle" id="heroRole">
+            Desenvolvedor Full-Stack, Back-End &amp; Segurança Cibernética
+          </p>
+
+          <p class="hero-bio" id="heroBio">
+            Estudante de Engenharia de Software (Univassouras) e ADS (UNINTER). Construo sistemas web completos, APIs robustas, aplicativos e ferramentas CLI com foco em segurança e boa engenharia.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projetos">
+              Explorar projetos
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+            </a>
+            <a class="btn btn-secondary" id="heroGithubBtn" href="https://github.com/shoowt" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.55 2.55 0 0 0 3.49 1 2.56 2.56 0 0 1 .76-1.6c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 0 1 1.24-3.22 4.3 4.3 0 0 1 .12-3.18s1.01-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23a4.3 4.3 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.8 5.62-5.48 5.92a2.86 2.86 0 0 1 .82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a class="btn btn-ghost" id="heroLinkedinBtn" href="https://www.linkedin.com/in/marcosspires/" target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <div class="hero-stats" id="heroStats"></div>
+        </div>
+
+        <!-- Interactive Developer Terminal -->
+        <aside class="terminal-card" aria-label="Terminal interativo de apresentação">
+          <div class="terminal-topbar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="terminal-title">shoowt@rj: ~/portfolio</div>
+          </div>
+
+          <div class="terminal-profile-strip">
+            <img
+              id="profileAvatar"
+              class="terminal-avatar"
+              src="https://avatars.githubusercontent.com/u/201294963?v=4"
+              alt="Foto de perfil de Marcos Gabriel Pires"
+              width="48"
+              height="48"
+            />
+            <div class="terminal-identity">
+              <div class="terminal-name" id="cardName">Marcos Gabriel Pires</div>
+              <div class="terminal-meta" id="cardMeta">@shoowt • Rio de Janeiro, Brasil</div>
+            </div>
+          </div>
+
+          <div class="terminal-body" id="terminalOutput" aria-live="polite"></div>
+
+          <div class="terminal-footer">
+            <div class="terminal-chips" aria-label="Atalhos de comandos">
+              <button class="term-chip" type="button" data-cmd="whoami">whoami</button>
+              <button class="term-chip" type="button" data-cmd="stack">stack</button>
+              <button class="term-chip" type="button" data-cmd="projetos">projetos</button>
+              <button class="term-chip" type="button" data-cmd="contato">contato</button>
+              <button class="term-chip" type="button" data-cmd="clear">clear</button>
+            </div>
+
+            <form class="terminal-input-row" id="terminalForm" autocomplete="off">
+              <span class="term-prompt" aria-hidden="true">$</span>
+              <input
+                class="terminal-input"
+                id="terminalInput"
+                type="text"
+                placeholder="Digite um comando (ex: help)..."
+                aria-label="Digite um comando no terminal"
+              />
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">Portfólio</div>
+            <h2 class="section-title">Projetos em Destaque</h2>
+            <p class="section-desc">
+              Soluções públicas construídas no meu GitHub — de SaaS multitenant e criptografia aplicada até apps Android nativos e ferramentas CLI de rede.
+            </p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/shoowt?tab=repositories" target="_blank" rel="noopener noreferrer">
+            Ver todos no GitHub ↗
+          </a>
+        </div>
+
+        <div class="filter-bar reveal" id="projectFilters" role="tablist" aria-label="Filtrar projetos por categoria"></div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- About & Stack -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">Perfil Técnico</div>
+            <h2 class="section-title">Sobre &amp; Stack</h2>
+            <p class="section-desc">
+              Combino desenvolvimento web/mobile moderno com fundamentos sólidos de back-end, bancos de dados relacionais e segurança cibernética.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-panel reveal" id="aboutPanel"></div>
+          <div class="skills-grid" id="skillsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Timeline -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">Trajetória</div>
+            <h2 class="section-title">Formação &amp; Foco Atual</h2>
+            <p class="section-desc">
+              Base acadêmica dupla em desenvolvimento e engenharia de software, aliada à prática constante com projetos reais e hackathons.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline" id="timelineList"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <div class="section-kicker">Contato</div>
+            <h2 class="contact-title">Vamos construir algo juntos?</h2>
+            <p class="contact-text">
+              Aberto a oportunidades de estágio, desenvolvimento full-stack/back-end, projetos freelance e troca de ideias sobre segurança e software.
+            </p>
+
+            <div class="email-copy-box">
+              <span class="email-text" id="contactEmailText">marcosgspires04@gmail.com</span>
+              <button class="btn btn-secondary btn-sm" id="copyEmailBtn" type="button">
+                Copiar
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-links-grid" id="contactLinksGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="currentYear">2026</span> Marcos Gabriel Pires (@shoowt). Hospedado no GitHub Pages.</div>
+      <a class="footer-top-link" href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-head">
+        <div>
+          <div class="modal-kicker" id="modalKicker"></div>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-subtitle" id="modalSubtitle"></p>
+        </div>
+        <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Fechar detalhes">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <p class="modal-body-text" id="modalSummary"></p>
+
+      <h4 class="modal-section-label">Destaques técnicos</h4>
+      <ul class="modal-highlights" id="modalHighlights"></ul>
+
+      <h4 class="modal-section-label">Tecnologias utilizadas</h4>
+      <div class="project-tech" id="modalTech"></div>
+
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
